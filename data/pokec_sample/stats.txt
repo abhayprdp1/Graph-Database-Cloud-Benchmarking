@@ -1,0 +1,3 @@
+nodes: 42620
+relationships: 200000
+source: SNAP soc-Pokec (https://snap.stanford.edu/data/soc-pokec.html)

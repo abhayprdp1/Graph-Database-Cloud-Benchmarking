@@ -1,0 +1,28 @@
+# Secrets — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Dataset cache (large .gz files)
+data/pokec_sample/.cache/
+
+# Results raw JSON (generated)
+results/raw/
+results/charts/
+results/consolidated.json
+results/results_tables.md
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
